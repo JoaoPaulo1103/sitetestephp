@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<title> Acesso ao banco de dados </title>
+	<link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+<body>
+<h1> Cadastro de Clientes</h1>
+<div id="cadastro">
+	<form method="post" action="atualiza_cliente.php">
+	  <table>
+		<tr>
+		<td id="texto">Nome :</td>
+		<td><input type="text" name="fnome" maxlength="40" class="txt"></td><br>
+		</tr>
+
+
+		<tr>
+		<td>Sobrenome :</td>
+		<td><input type="text" name="fsobrenome" maxlength="40" class="txt"></td><br>
+    	</tr>
+
+    	<tr>
+		<td>RG :</td>
+		<td><input type="text" name="frg" maxlength="12" class="txt"></td><br>
+	    </tr>
+
+	    <tr>
+		<td>Endereço :</td>
+		<td><input type="text" name="fendereco" maxlength="80" class="txt"></td><br>
+	    </tr>
+
+	    <tr>
+		<td>Telefone :</td>
+		<td><input type="text" name="ftelefone" maxlength="13" class="txt"></td><br>
+	    </tr>
+
+	    <tr>
+		<td><input type="submit" value="Enviar"></td>
+		</tr>
+
+		
+		</table>
+	</form>
+</div>
+</body>
+</html>
